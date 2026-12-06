@@ -120,9 +120,9 @@
       "display_name": "Require Pet License?",
       "group": "Game Options",
       "values": {
-        "Off": 0,
-        "Krokotopia": 1,
-        "Marleybone": 2
+        "Off": 2,
+        "Krokotopia": 0,
+        "Marleybone": 1
       },
       "default": 0
     }
