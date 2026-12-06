@@ -5983,6 +5983,147 @@
         "*World WS - Wysteria Storyline*"
       ],
       "requires": ""
+    },
+    {
+      "name": "Barkskin Treant",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Tanglewood Way Enemies",
+        "WS - Pigswick Academy Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Beatrice Wildwind",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pigswick Academy Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Bleys Flamerender",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pigswick Academy Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Chester Droors",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pigswick Academy Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Enraged Wildclaw",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pigswick Academy Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Green Man Minion",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pigswick Academy Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Kisai Shugenja",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pigswick Academy Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Nalia Dunestrider",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pigswick Academy Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Randolph Spellshine",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pigswick Academy Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Green Man",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Tanglewood Way Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Lord Bramble",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Tanglewood Way Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Hobgoblin",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pegasus Place Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Lord Graustark",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pegasus Place Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Wood Goblin",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "Wysteria Enemies",
+        "WS - Pegasus Place Enemies"
+      ],
+      "requires": ""
     }
   ]
 }
