@@ -100,5 +100,180 @@
       "activities"
     ],
     "hidden": false
+  },
+  "WC - The Commons Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "wc_sidequests"
+    ],
+    "hidden": false
+  },
+  "WC - Shopping District Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "wc_sidequests"
+    ],
+    "hidden": false
+  },
+  "WC - Olde Town Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "wc_sidequests"
+    ],
+    "hidden": false
+  },
+  "WC - Cyclops Lane Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "wc_sidequests"
+    ],
+    "hidden": false
+  },
+  "WC - Triton Avenue Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "wc_sidequests"
+    ],
+    "hidden": false
+  },
+  "WC - Firecat Alley Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "wc_sidequests"
+    ],
+    "hidden": false
+  },
+  "WC - Colossus Boulevard Quests": {
+    "yaml_option": [
+      "sidequests",
+      "wc_sidequests"
+    ],
+    "hidden": false
+  },
+  "WC - Ravenwood Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "wc_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - The Oasis Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - Royal Hall Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - Chamber of Fire Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - Palace of Fire Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - Entrance Hall Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - Grand Arena Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - Ahnic Family Tomb Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - Djeserit Family Tomb Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - Karanahn Barracks Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "KT - Well of Spirits Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "MB - Digmoore Station Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "mb_sidequests"
+    ],
+    "hidden": false
+  },
+  "MB - Regent's Square Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "mb_sidequests"
+    ],
+    "hidden": false
+  },
+  "MB - Hyde Park Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "mb_sidequests"
+    ],
+    "hidden": false
+  },
+  "MB - Chelsea Court Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "mb_sidequests"
+    ],
+    "hidden": false
+  },
+  "MB - Scotland Yard Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "mb_sidequests"
+    ],
+    "hidden": false
+  },
+  "MB - Newgate Prison Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "mb_sidequests"
+    ],
+    "hidden": false
+  },
+  "MB - Knight's Court Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "mb_sidequests"
+    ],
+    "hidden": false
   }
 }

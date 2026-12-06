@@ -5641,6 +5641,348 @@
         "KT - Kembaalung Village Enemies"
       ],
       "requires": ""
+    },
+    {
+      "name": "[WS-01] To the Registrar",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-02] Exchange Student",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-03] The Spiral Cup",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-04] Bunking With the Enemy",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-05] Meet the New Boss",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-06] Teacher Teacher",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-07] Seek Out the Source",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-08] O'Hare-y Situation",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-09] Goblin Up",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-10] Hey Verne!",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-11] Of Unknown Origin",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-12] Lapin It Up",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-13] In-Flight Meals",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-14] Hobble Gobble",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-15] Peg-A-Portal",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-16] Shopping List",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-17] Check This Out",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-18] Return to Verne",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-19] Portal Remains",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-20] The Starting Bell",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-21] One Good Tournament",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-22] It Was Just Here...",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-23] Show Must Go On",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-24] The Principal's Office",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-25] Housing Bureau",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-26] All Signs Point To...",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-27] Get a Clue",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-28] Tree and Leaf",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-29] Second Chants",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-30] For Want of a Wand",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-31] Let's Dance",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-32] Take Your Leave",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-33] Green Thumb",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-34] Tree Top",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-35] Step Into My Parlor",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-36] Bramble On",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-37] Last Round",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[WS-38] We Are the Champions",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "*World WS - Wysteria Storyline*"
+      ],
+      "requires": ""
     }
   ]
 }
