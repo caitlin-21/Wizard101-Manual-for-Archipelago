@@ -61,6 +61,42 @@
     },
     {
       "count": 1,
+      "name": "Pegasus Place Key",
+      "category": [
+        "Wysteria Keys",
+        "Wysteria"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Tanglewood Way Key",
+      "category": [
+        "Wysteria Keys",
+        "Wysteria"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Pegasus Place Side Quest Key",
+      "category": [
+        "Wysteria Keys",
+        "Wysteria"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Tanglewood Way Side Quest Key",
+      "category": [
+        "Wysteria Keys",
+        "Wysteria"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Triton Avenue Key",
       "category": [
         "Wizard City Streets"

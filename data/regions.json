@@ -80,8 +80,31 @@
     "requires": "|Grizzleheim World Key|"
   },
   "Pigswick Academy": {
-    "connects_to": [],
+    "connects_to": [
+      "Pegasus Place"
+    ],
     "requires": "|Wysteria World Key|"
+  },
+  "Pegasus Place": {
+    "connects_to": [
+      "Tanglewood Way",
+      "Pegasus Place Sidequests"
+    ],
+    "requires": "|Pegasus Place Key|"
+  },
+  "Pegasus Place Sidequests": {
+    "connects_to": [],
+    "requires": "|Pegasus Place Side Quest Key|"
+  },
+  "Tanglewood Way": {
+    "connects_to": [
+      "Tanglewood Way Sidequests"
+    ],
+    "requires": "|Tanglewood Way Key|"
+  },
+  "Tanglewood Way Sidequests": {
+    "connects_to": [],
+    "requires": "|Tanglewood Way Side Quest Key|"
   },
   "Olde Town": {
     "connects_to": [
