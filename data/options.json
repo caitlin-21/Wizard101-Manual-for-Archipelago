@@ -42,6 +42,51 @@
       "default": false,
       "group": "Checks and Sanities"
     },
+    "sidequests": {
+      "description": [
+        "Add locations for Side Quests in all enabled Worlds - !Must be enabled for any side quests to be enabled!"
+      ],
+      "type": "Toggle",
+      "display_name": "Side Quests",
+      "default": true,
+      "group": "Side Quest Options"
+    },
+    "wc_sidequests": {
+      "description": [
+        "Add locations for Side Quests in Wizard City"
+      ],
+      "type": "Toggle",
+      "display_name": "Wizard City Side Quests",
+      "default": true,
+      "group": "Side Quest Options"
+    },
+    "kt_sidequests": {
+      "description": [
+        "Add locations for Side Quests in Krokotopia"
+      ],
+      "type": "Toggle",
+      "display_name": "Krokotopia Side Quests",
+      "default": true,
+      "group": "Side Quest Options"
+    },
+    "mb_sidequests": {
+      "description": [
+        "Add locations for Side Quests in Marleybone"
+      ],
+      "type": "Toggle",
+      "display_name": "Marleybone Side Quests",
+      "default": true,
+      "group": "Side Quest Options"
+    },
+    "ws_sidequests": {
+      "description": [
+        "Add locations for Side Quests in Wysteria, if Wysteria is enabled"
+      ],
+      "type": "Toggle",
+      "display_name": "Wysteria Side Quests",
+      "default": false,
+      "group": "Side Quest Options"
+    },
     "kembaalung": {
       "description": [
         "Add locations for Kembaalung Village region."
@@ -49,7 +94,7 @@
       "type": "Toggle",
       "display_name": "Kembaalung Village",
       "default": false,
-      "group": "Side World Content"
+      "group": "Side Worlds"
     },
     "grizzleheim": {
       "description": [
@@ -58,7 +103,7 @@
       "type": "Toggle",
       "display_name": "Grizzleheim",
       "default": false,
-      "group": "Side World Content"
+      "group": "Side Worlds"
     },
     "wysteria": {
       "description": [
@@ -67,7 +112,7 @@
       "type": "Toggle",
       "display_name": "Wysteria",
       "default": false,
-      "group": "Side World Content"
+      "group": "Side Worlds"
     },
     "starting_school": {
       "description": [
