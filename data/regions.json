@@ -102,14 +102,8 @@
     "requires": "|Pegasus Place Side Quest Key|"
   },
   "Tanglewood Way": {
-    "connects_to": [
-      "Tanglewood Way Sidequests"
-    ],
-    "requires": "|Tanglewood Way Key|"
-  },
-  "Tanglewood Way Sidequests": {
     "connects_to": [],
-    "requires": "|Tanglewood Way Side Quest Key|"
+    "requires": "|Tanglewood Way Key|"
   },
   "Olde Town": {
     "connects_to": [
