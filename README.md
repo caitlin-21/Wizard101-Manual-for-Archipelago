@@ -13,7 +13,7 @@ Some people call it "the honor system"!
 
 ## How do I play?
 
-Download the manual_wizard101_caitlin21.apworld from the [Releases]([link](https://github.com/caitlin-21/Wizard101-Manual-for-Archipelago/releases/latest) page, and put it in your Archipelago\custom_worlds folder in your Archipelago installation. Restart your Archipelago launcher if it is open, then find "Manual Client" in the launcher. Select "manual_wizard101_caitlin21" as the apworld to use in the Manual client, and connect to the room as normal.
+Download the manual_wizard101_caitlin21.apworld from the [Releases](https://github.com/caitlin-21/Wizard101-Manual-for-Archipelago/releases/latest) page, and put it in your Archipelago\custom_worlds folder in your Archipelago installation. Restart your Archipelago launcher if it is open, then find "Manual Client" in the launcher. Select "manual_wizard101_caitlin21" as the apworld to use in the Manual client, and connect to the room as normal.
 
 ## How does it work for Wizard101?
 
