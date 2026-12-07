@@ -830,6 +830,32 @@
         "Kembaalung Enemies"
       ],
       "filler": true
+    },
+    {
+      "count": 14,
+      "name": "Wysteria Monster Animus",
+      "category": [
+        "Monster Anima",
+        "Wysteria Enemies"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Reagent Bag",
+      "category": [
+        "Licenses"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Pigswick Academy Side Quest Key",
+      "category": [
+        "Wysteria",
+        "Wysteria Keys"
+      ],
+      "progression": true
     }
   ]
 }

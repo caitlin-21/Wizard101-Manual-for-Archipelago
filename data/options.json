@@ -48,6 +48,12 @@
       ],
       "type": "Toggle",
       "display_name": "Zeke Quests",
+    "reagentsanity": {
+      "description": [
+        "Add locations for every harvestable reagent in the game"
+      ],
+      "type": "Toggle",
+      "display_name": "Reagentsanity",
       "default": false,
       "group": "Checks and Sanities"
     },
@@ -165,7 +171,20 @@
         "Early": 1,
         "Off": 2
       }
+    },
+    "petrequired": {
+      "description": [
+        "Optionally adds the Pet License as a required item for accessing the selected world (and beyond)"
+      ],
+      "type": "Choice",
+      "display_name": "Require Pet License?",
+      "group": "Game Options",
+      "values": {
+        "Off": 2,
+        "Krokotopia": 0,
+        "Marleybone": 1
+      },
+      "default": 0
     }
   }
-
 }
