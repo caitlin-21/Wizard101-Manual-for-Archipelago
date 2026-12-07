@@ -6124,6 +6124,208 @@
         "WS - Pegasus Place Enemies"
       ],
       "requires": ""
+    },
+    {
+      "name": "Cat Tail",
+      "region": "The Commons",
+      "category": [
+        "Reagents",
+        "WC - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Water Lily (Cat Tail)",
+      "region": "The Commons",
+      "category": [
+        "Reagents",
+        "WC - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Kelp (Cat Tail)",
+      "region": "The Commons",
+      "category": [
+        "Reagents",
+        "WC - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Flax",
+      "region": "The Commons",
+      "category": [
+        "Reagents",
+        "WC - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Frosted Flax (Flax)",
+      "region": "The Commons",
+      "category": [
+        "Reagents",
+        "WC - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Deep Mushroom",
+      "region": "The Commons",
+      "category": [
+        "Reagents",
+        "WC - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Nightshade (Deep Mushroom)",
+      "region": "The Commons",
+      "category": [
+        "Reagents",
+        "WC - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Mist Wood",
+      "region": "Ravenwood",
+      "category": [
+        "Reagents",
+        "WC - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Acorn (Mist Wood)",
+      "region": "Ravenwood",
+      "category": [
+        "Reagents",
+        "WC - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Frost Flower",
+      "region": "Northguard",
+      "category": [
+        "Reagents",
+        "GH - Reagents",
+        "Grizzleheim"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Grendelweed (Frost Flower)",
+      "region": "Northguard",
+      "category": [
+        "Reagents",
+        "GH - Reagents",
+        "Grizzleheim"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Ore",
+      "region": "The Oasis",
+      "category": [
+        "Reagents",
+        "KT - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Diamond (Ore)",
+      "region": "The Oasis",
+      "category": [
+        "Reagents",
+        "KT - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Stone Block",
+      "region": "The Oasis",
+      "category": [
+        "Reagents",
+        "KT - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Fossil (Stone Block)",
+      "region": "The Oasis",
+      "category": [
+        "Reagents",
+        "KT - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Parchment",
+      "region": "Chamber of Fire",
+      "category": [
+        "Reagents",
+        "KT - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Ancient Scroll (Parchment)",
+      "region": "Chamber of Fire",
+      "category": [
+        "Reagents",
+        "KT - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Sandstone (Stone Block)",
+      "region": "The Oasis",
+      "category": [
+        "Reagents",
+        "KT - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Scrap Iron",
+      "region": "Regent's Square",
+      "category": [
+        "Reagents",
+        "MB - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Spring (Scrap Iron)",
+      "region": "Regent's Square",
+      "category": [
+        "Reagents",
+        "MB - Reagents"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Black Lotus",
+      "region": "Kembaalung Village",
+      "category": [
+        "Reagents",
+        "KT - Reagents",
+        "Kembaalung"
+      ],
+      "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "Black Pearl (Black Lotus)",
+      "region": "Kembaalung Village",
+      "category": [
+        "Reagents",
+        "KT - Reagents",
+        "Kembaalung"
+      ],
+      "requires": "|Reagent Bag|"
     }
   ]
 }
