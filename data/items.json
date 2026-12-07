@@ -257,9 +257,36 @@
     },
     {
       "count": 1,
+      "name": "Northguard Side Quest Key",
+      "category": [
+        "Grizzleheim Side Quests",
+        "Grizzleheim"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Savarstaad Pass Key",
       "category": [
         "Grizzleheim Streets",
+        "Grizzleheim"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Savarstaad Pass Side Quest Key",
+      "category": [
+        "Grizzleheim Side Quests",
+        "Grizzleheim"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Vigrid Roughland Side Quest Key",
+      "category": [
+        "Grizzleheim Side Quests",
         "Grizzleheim"
       ],
       "progression": true
@@ -278,6 +305,15 @@
       "name": "Mirkholm Keep Key",
       "category": [
         "Grizzleheim Streets",
+        "Grizzleheim"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Mirkholm Keep Side Quest Key",
+      "category": [
+        "Grizzleheim Side Quests",
         "Grizzleheim"
       ],
       "progression": true
@@ -415,6 +451,15 @@
       "category": [
         "Zeke Quests",
         "Wysteria"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Yardbirds (GH)",
+      "category": [
+        "Zeke Quests",
+        "Grizzleheim"
       ],
       "progression": true
     },
@@ -560,6 +605,15 @@
       "category": [
         "Wysteria",
         "Wysteria Side Quests"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Lore of the Runes (GH)",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Side Quests"
       ],
       "progression": true
     },

@@ -16,7 +16,7 @@
     "death_link": {
       "default": false
     },
-    "_filler_traps": {
+    "filler_traps": {
       "_comment": "Using values here let you set a 'recommended' filler_trap percentage or even a default percentage",
       "values": {
         "recommended": 20
@@ -59,6 +59,33 @@
       "display_name": "Reagentsanity",
       "default": false,
       "group": "Checks and Sanities"
+    },
+    "kembaalung": {
+      "description": [
+        "Add locations for Kembaalung Village region."
+      ],
+      "type": "Toggle",
+      "display_name": "Kembaalung Village",
+      "default": false,
+      "group": "Side Worlds"
+    },
+    "grizzleheim": {
+      "description": [
+        "Add locations for Grizzleheim regions."
+      ],
+      "type": "Toggle",
+      "display_name": "Grizzleheim",
+      "default": false,
+      "group": "Side Worlds"
+    },
+    "wysteria": {
+      "description": [
+        "Add locations for Wysteria regions."
+      ],
+      "type": "Toggle",
+      "display_name": "Wysteria",
+      "default": false,
+      "group": "Side Worlds"
     },
     "sidequests": {
       "description": [
@@ -105,32 +132,14 @@
       "default": false,
       "group": "Side Quest Options"
     },
-    "kembaalung": {
+    "gh_sidequests": {
       "description": [
-        "Add locations for Kembaalung Village region."
+        "Add locations for Side Quests in Grizzleheim, if Grizzleheim is enabled"
       ],
       "type": "Toggle",
-      "display_name": "Kembaalung Village",
+      "display_name": "Grizzleheim Side Quests",
       "default": false,
-      "group": "Side Worlds"
-    },
-    "grizzleheim": {
-      "description": [
-        "Add locations for Grizzleheim regions."
-      ],
-      "type": "Toggle",
-      "display_name": "Grizzleheim",
-      "default": false,
-      "group": "Side Worlds"
-    },
-    "wysteria": {
-      "description": [
-        "Add locations for Wysteria regions."
-      ],
-      "type": "Toggle",
-      "display_name": "Wysteria",
-      "default": false,
-      "group": "Side Worlds"
+      "group": "Side Quest Options"
     },
     "starting_school": {
       "description": [

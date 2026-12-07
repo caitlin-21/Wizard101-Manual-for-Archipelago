@@ -279,21 +279,24 @@
   "WS - Pegasus Place Side Quests": {
     "yaml_option": [
       "sidequests",
-      "ws_sidequests"
+      "ws_sidequests",
+      "wysteria"
     ],
     "hidden": false
   },
   "WS - Pigswick Academy Side Quests": {
     "yaml_option": [
       "sidequests",
-      "ws_sidequests"
+      "ws_sidequests",
+      "wysteria"
     ],
     "hidden": false
   },
   "WS - Tanglewood Way Side Quests": {
     "yaml_option": [
       "sidequests",
-      "ws_sidequests"
+      "ws_sidequests",
+      "wysteria"
     ],
     "hidden": false
   },
@@ -325,6 +328,14 @@
     ],
     "hidden": false
   },
+  "Grizzleheim Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "gh_sidequests",
+      "grizzleheim"
+    ],
+    "hidden": false
+  },
   "Zeke Quests": {
     "yaml_option": [
       "zekesanity"
@@ -353,6 +364,38 @@
     "yaml_option": [
       "wysteria",
       "zekesanity"
+    ],
+    "hidden": false
+  },
+  "GH - Northguard Side Quests": {
+    "yaml_option": [
+      "grizzleheim",
+      "sidequests",
+      "gh_sidequests"
+    ],
+    "hidden": false
+  },
+  "GH - Savarstaad Pass Side Quests": {
+    "yaml_option": [
+      "grizzleheim",
+      "sidequests",
+      "gh_sidequests"
+    ],
+    "hidden": false
+  },
+  "GH - Vigrid Roughland Side Quests": {
+    "yaml_option": [
+      "grizzleheim",
+      "sidequests",
+      "gh_sidequests"
+    ],
+    "hidden": false
+  },
+  "GH - Mirkholm Keep Side Quests": {
+    "yaml_option": [
+      "grizzleheim",
+      "sidequests",
+      "gh_sidequests"
     ],
     "hidden": false
   },
