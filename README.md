@@ -24,11 +24,11 @@ The Victory condition for Wizard101 is currently set at the quest "The Last Meow
 - Every Mainline Quest from Wizard City through Marleybone
 - Optionally, every Mainline Quest in Grizzleheim, up until and not including Jotun or Ravenscar
 - Optionally, every Mainline Quest in Wysteria
-- Optionally, every Side Quest in the included worlds (not yet including Grizzleheim)
+- Optionally, every Side Quest in the included worlds
   - Side Quests can be individually toggled per world
 - Optionally, every item Zeke asks you to find in his quests
 - Optionally, every book pedestal asked for in the various quests per world
-- Optionally, every type of Enemy in the included worlds (not yet including Grizzleheim)
+- Optionally, every type of Enemy in the included worlds
 - Optionally, every minigame in the Fairegrounds
 - Optionally, every minigame in the Pet Pavilion
 - Optionally, every type of Reagent that can be harvested in the overworld in each world
