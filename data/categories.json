@@ -275,5 +275,11 @@
       "mb_sidequests"
     ],
     "hidden": false
+  },
+  "Reagents": {
+    "yaml_option": [
+      "reagentsanity"
+    ],
+    "hidden": true
   }
 }

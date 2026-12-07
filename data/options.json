@@ -42,6 +42,15 @@
       "default": false,
       "group": "Checks and Sanities"
     },
+    "reagentsanity": {
+      "description": [
+        "Add locations for every harvestable reagent in the game"
+      ],
+      "type": "Toggle",
+      "display_name": "Reagentsanity",
+      "default": false,
+      "group": "Checks and Sanities"
+    },
     "sidequests": {
       "description": [
         "Add locations for Side Quests in all enabled Worlds - !Must be enabled for any side quests to be enabled!"

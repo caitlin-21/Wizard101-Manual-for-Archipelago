@@ -81,9 +81,14 @@
   },
   "Pigswick Academy": {
     "connects_to": [
-      "Pegasus Place"
+      "Pegasus Place",
+      "Pigswick Academy Sidequests"
     ],
     "requires": "|Wysteria World Key|"
+  },
+  "Pigswick Academy Sidequests": {
+    "connects_to": [],
+    "requires": "|Pigswick Academy Side Quest Key|"
   },
   "Pegasus Place": {
     "connects_to": [
