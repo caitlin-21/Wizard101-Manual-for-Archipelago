@@ -6430,6 +6430,8 @@
         "WS - Pegasus Place Side Quests"
       ],
       "requires": "|Tanglewood Way Key|"
+    },
+    {
       "name": "Cat Tail",
       "region": "The Commons",
       "category": [

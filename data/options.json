@@ -48,6 +48,9 @@
       ],
       "type": "Toggle",
       "display_name": "Zeke Quests",
+      "default": true,
+      "group": "Checks and Sanities"
+    },
     "reagentsanity": {
       "description": [
         "Add locations for every harvestable reagent in the game"
