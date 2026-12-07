@@ -895,6 +895,15 @@
       "filler": true
     },
     {
+      "count": 49,
+      "name": "Grizzleheim Monster Animus",
+      "category": [
+        "Monster Anima",
+        "Grizzleheim Enemies"
+      ],
+      "filler": true
+    },
+    {
       "count": 1,
       "name": "Reagent Bag",
       "category": [
