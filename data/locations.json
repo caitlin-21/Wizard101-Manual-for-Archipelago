@@ -6632,6 +6632,694 @@
         "Kembaalung"
       ],
       "requires": "|Reagent Bag|"
+    },
+    {
+      "name": "[NG-01] Sitting Bear",
+      "region": "Northguard Sidequests",
+      "category": [
+        "Grizzleheim",
+        "GH - Northguard Side Quests"
+      ],
+      "requires": "|Savarstaad Pass Key|"
+    },
+    {
+      "name": "[NG-02] Fall Tree Bowers",
+      "region": "Northguard Sidequests",
+      "category": [
+        "Grizzleheim",
+        "GH - Northguard Side Quests"
+      ],
+      "requires": "|Savarstaad Pass Key|"
+    },
+    {
+      "name": "[MK-01] I'm a Lumberjack",
+      "region": "Mirkholm Keep Sidequests",
+      "category": [
+        "Grizzleheim",
+        "GH - Mirkholm Keep Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[SP-01] Armed for Bear",
+      "region": "Savarstaad Pass Sidequests",
+      "category": [
+        "Grizzleheim",
+        "GH - Savarstaad Pass Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[SP-02] Mind over Mandrake",
+      "region": "Savarstaad Pass Sidequests",
+      "category": [
+        "Grizzleheim",
+        "GH - Savarstaad Pass Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[SP-03] Frither-wing",
+      "region": "Savarstaad Pass Sidequests",
+      "category": [
+        "Grizzleheim",
+        "GH - Savarstaad Pass Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[SP-04] Worse Than Its Bark",
+      "region": "Savarstaad Pass Sidequests",
+      "category": [
+        "Grizzleheim",
+        "GH - Savarstaad Pass Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[SP-05] Talon Tales",
+      "region": "Savarstaad Pass Sidequests",
+      "category": [
+        "Grizzleheim",
+        "GH - Savarstaad Pass Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[VR-01] Family Heirlooms",
+      "region": "Vigrid Roughland Sidequests",
+      "category": [
+        "Grizzleheim",
+        "GH - Vigrid Roughland Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Lore of the Runes - Throne Room",
+      "region": "Northguard",
+      "category": [
+        "Grizzleheim",
+        "GH - Book Quest"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Lore of the Runes - Savarstaad Pass",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "GH - Book Quest"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Lore of the Runes - Frostholm",
+      "region": "Frostholm",
+      "category": [
+        "Grizzleheim",
+        "GH - Book Quest"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Lore of the Runes - Mirkholm Keep",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "GH - Book Quest"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Lore of the Runes - Winterdeep Warren",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "GH - Book Quest"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Lore of the Runes - Hall of Valor",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "GH - Book Quest"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "First Yardbird - Northguard",
+      "region": "Northguard",
+      "category": [
+        "Grizzleheim",
+        "GH - The Yardbirds (Zeke)"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Second Yardbird - Savarstaad Pass",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "GH - The Yardbirds (Zeke)"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Third Yardbird - Savarstaad Pass",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "GH - The Yardbirds (Zeke)"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Fourth Yardbird - Vigrid Roughland",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "GH - The Yardbirds (Zeke)"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Fifth Yardbird - Vigrid Roughland",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "GH - The Yardbirds (Zeke)"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Sixth Yardbird - Mirkholm Keep",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "GH - The Yardbirds (Zeke)"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Seventh Yardbird - Mirkholm Keep",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "GH - The Yardbirds (Zeke)"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Bloodseeker",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Splithoof Rager",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Deep Woods Imp",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Forest Pest",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Frithir",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Gnissa",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Grendel Darter",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Grendel Urchin",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Ironsplinter",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Shattertusk",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Skathi",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Skellek",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Splithoof Barbarian",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Thulinn",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Troubled Warrior",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Webwood Creeper",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Webwood Scuttler",
+      "region": "Savarstaad Pass",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Wildroot",
+      "region": "Savarstaad Pass Sidequests",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Savarstaad Pass Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Decaying Bogwalker",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Diseased Wildclaw",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Drek Darktooth",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Ferocious Wildclaw",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Hungry Soul",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Lothin Doombringer",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Red Claw Informer",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Red Claw Traitor",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Gunnar Quickaxe",
+      "region": "Frostholm",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Frostholm Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Haldor Stormwatcher",
+      "region": "Frostholm",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Frostholm Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Ivar Andersson",
+      "region": "Frostholm",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Frostholm Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Olaf Ironchains",
+      "region": "Frostholm",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Frostholm Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Red Claw Striker",
+      "region": "Frostholm",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Frostholm Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Red Claw Charger",
+      "region": "Frostholm",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Frostholm Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Scarsnout",
+      "region": "Frostholm",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Frostholm Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Splithoof Bloodguard",
+      "region": "Frostholm",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Frostholm Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Boulderbone",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Canyon Rager",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Gath Duskwraith",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Grendel Mossback",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Grendel Wortling",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Herkir",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Howling Banshee",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Hyglak Shadowstalker",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Moonstrider Guard",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Moonstrider Howler",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Moonstrider Scout",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Moonstrider Watcher",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Munin Mistweaver",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Otto Winterwatch",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Scarl Doomhowler",
+      "region": "Mirkholm Keep",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Mirkholm Keep Enemies"
+      ],
+      "requires": ""
     }
   ]
 }

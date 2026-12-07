@@ -75,9 +75,14 @@
   },
   "Northguard": {
     "connects_to": [
-      "Savarstaad Pass"
+      "Savarstaad Pass",
+      "Northguard Sidequests"
     ],
     "requires": "|Grizzleheim World Key|"
+  },
+  "Northguard Sidequests": {
+    "connects_to": [],
+    "requires": "|Northguard Side Quest Key|"
   },
   "Pigswick Academy": {
     "connects_to": [
@@ -325,19 +330,35 @@
   },
   "Savarstaad Pass": {
     "connects_to": [
-      "Vigrid Roughland"
+      "Vigrid Roughland",
+      "Savarstaad Pass Sidequests"
     ],
-    "requires": "|Savarstaad Pass Key| AND |Progressive Pip Cost:4|"
+    "requires": "|Savarstaad Pass Key|"
+  },
+  "Savarstaad Pass Sidequests": {
+    "connects_to": [],
+    "requires": "|Savarstaad Pass Side Quest Key|"
   },
   "Vigrid Roughland": {
     "connects_to": [
-      "Frostholm"
+      "Frostholm",
+      "Vigrid Roughland Sidequests"
     ],
     "requires": "|Vigrid Roughland Key|"
   },
-  "Mirkholm Keep": {
+  "Vigrid Roughland Sidequests": {
     "connects_to": [],
+    "requires": "|Vigrid Roughland Side Quest Key|"
+  },
+  "Mirkholm Keep": {
+    "connects_to": [
+      "Mirkholm Keep Sidequests"
+    ],
     "requires": "|Mirkholm Keep Key|"
+  },
+  "Mirkholm Keep Sidequests": {
+    "connects_to": [],
+    "requires": "|Mirkholm Keep Side Quest Key|"
   },
   "The Commons Sidequests": {
     "connects_to": [],
@@ -363,7 +384,7 @@
     "connects_to": [
       "Mirkholm Keep"
     ],
-    "requires": ""
+    "requires": "|Progressive Pip Cost: 4|"
   },
   "Royal Hall Sidequests": {
     "connects_to": [],
