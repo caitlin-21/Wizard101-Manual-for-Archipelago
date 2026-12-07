@@ -4,7 +4,8 @@ This is a Manual APWorld for playing Wizard101 as part of an [Archipelago](https
 
 ## What is a Manual APWorld?
 
-*From the Manual for Archipelago Documentation:*
+*From the Manual for Archipelago Documentation:* 
+
 Manual is a customizable APWorld template for [Archipelago](https://github.com/ArchipelagoMW/Archipelago) that can be applied to any game. 
 
 You tell it what locations you want to be able to check and what items you want randomized, and it gets rolled into a multiworld as normal. Using the ManualClient program, you can manually check off locations that you've checked, and the client will tell you what items you now have access to use. **Limiting what items you use is done manually by you until you see the item in the list.** The victory condition is also up to you and, once you've completed it, there's a "Victory!" location at the bottom of the location list that you can click to end your seed.
@@ -13,26 +14,26 @@ Some people call it "the honor system"!
 
 ## How do I play?
 
-Download the manual_wizard101_caitlin21.apworld from the [Releases](https://github.com/caitlin-21/Wizard101-Manual-for-Archipelago/releases/latest) page, and put it in your Archipelago\custom_worlds folder in your Archipelago installation. Restart your Archipelago launcher if it is open, then find "Manual Client" in the launcher. Select "manual_wizard101_caitlin21" as the apworld to use in the Manual client, and connect to the room as normal.
+Download the **manual_wizard101_caitlin21.apworld** from the [Releases](https://github.com/caitlin-21/Wizard101-Manual-for-Archipelago/releases/latest) page, and put it in your Archipelago\custom_worlds folder in your Archipelago installation. Restart your Archipelago launcher if it is open, then find "Manual Client" in the launcher. Select "manual_wizard101_caitlin21" as the apworld to use in the Manual client, and connect to the room as normal.
 
 ## How does it work for Wizard101?
 
 The Victory condition for Wizard101 is currently set at the quest "The Last Meow" at the end of Marleybone, making the Big Ben dungeon into the final challenge for your wizard. Progress through the story is locked by individual Street Access Keys (*e.g. Triton Avenue Key unlocks locations that require visiting Triton Avenue*)
 
-The Locations in the Wizard101 Manual for Archipelago are:
+### The Locations in the Wizard101 Manual for Archipelago are:
 - Every Mainline Quest from Wizard City through Marleybone
 - Optionally, every Mainline Quest in Grizzleheim, up until and not including Jotun or Ravenscar
 - Optionally, every Mainline Quest in Wysteria
 - Optionally, every Side Quest in the included worlds (not yet including Grizzleheim)
   - Side Quests can be individually toggled per world
-- Optionally, every item Zeke asks you to find in his quest
+- Optionally, every item Zeke asks you to find in his quests
 - Optionally, every book pedestal asked for in the various quests per world
 - Optionally, every type of Enemy in the included worlds (not yet including Grizzleheim)
 - Optionally, every minigame in the Fairegrounds
 - Optionally, every minigame in the Pet Pavilion
 - Optionally, every type of Reagent that can be harvested in the overworld in each world
 
-The items to be randomized are:
+### The items to be randomized are:
 - Street Keys to access every street in each World
   - Cyclops Lane, Firecat Alley, Triton Avenue, Colossus Boulevard, and Golem Court in Wizard City
   - Royal Hall, Chamber of Fire, Palace of Fire, Hall of Champions, Grand Arena, Ahnic and Djeserit Family Tombs, and the Karanahn Barracks in Krokotopia
