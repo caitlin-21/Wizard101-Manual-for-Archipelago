@@ -81,16 +81,7 @@
       "count": 1,
       "name": "Pegasus Place Side Quest Key",
       "category": [
-        "Wysteria Keys",
-        "Wysteria"
-      ],
-      "progression": true
-    },
-    {
-      "count": 1,
-      "name": "Tanglewood Way Side Quest Key",
-      "category": [
-        "Wysteria Keys",
+        "Wysteria Side Quests",
         "Wysteria"
       ],
       "progression": true
@@ -420,6 +411,15 @@
     },
     {
       "count": 1,
+      "name": "The Wallflowers (WS)",
+      "category": [
+        "Zeke Quests",
+        "Wysteria"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Royal Hall Side Quest Key",
       "category": [
         "Krokotopia Side Quests"
@@ -548,9 +548,18 @@
     },
     {
       "count": 1,
-      "name": "Book Quest (MB)",
+      "name": "Reading into the Past (MB)",
       "category": [
         "Marleybone Side Quests"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Pigswick Papers (WS)",
+      "category": [
+        "Wysteria",
+        "Wysteria Side Quests"
       ],
       "progression": true
     },
@@ -748,7 +757,7 @@
     },
     {
       "count": 1,
-      "name": "Book Quest (WC)",
+      "name": "The Lore You Know (WC)",
       "category": [
         "Wizard City Side Quests"
       ],

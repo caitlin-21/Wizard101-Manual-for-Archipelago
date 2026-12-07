@@ -275,5 +275,85 @@
       "mb_sidequests"
     ],
     "hidden": false
+  },
+  "WS - Pegasus Place Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "ws_sidequests"
+    ],
+    "hidden": false
+  },
+  "WS - Pigswick Academy Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "ws_sidequests"
+    ],
+    "hidden": false
+  },
+  "WS - Tanglewood Way Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "ws_sidequests"
+    ],
+    "hidden": false
+  },
+  "Wizard City Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "wc_sidequests"
+    ],
+    "hidden": false
+  },
+  "Krokotopia Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "kt_sidequests"
+    ],
+    "hidden": false
+  },
+  "Marleybone Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "mb_sidequests"
+    ],
+    "hidden": false
+  },
+  "Wysteria Side Quests": {
+    "yaml_option": [
+      "sidequests",
+      "ws_sidequests"
+    ],
+    "hidden": false
+  },
+  "Zeke Quests": {
+    "yaml_option": [
+      "zekesanity"
+    ],
+    "hidden": false
+  },
+  "WC - The Smiths (Zeke)": {
+    "yaml_option": [
+      "zekesanity"
+    ],
+    "hidden": false
+  },
+  "KT - The Beetles (Zeke)": {
+    "yaml_option": [
+      "zekesanity"
+    ],
+    "hidden": false
+  },
+  "MB - Stray Cats (Zeke)": {
+    "yaml_option": [
+      "zekesanity"
+    ],
+    "hidden": false
+  },
+  "WS - The Wallflowers (Zeke)": {
+    "yaml_option": [
+      "wysteria",
+      "zekesanity"
+    ],
+    "hidden": false
   }
 }

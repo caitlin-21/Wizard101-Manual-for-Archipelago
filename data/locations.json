@@ -2030,7 +2030,7 @@
       "category": [
         "WC - The Commons Side Quests"
       ],
-      "requires": "|Triton Avenue Key| AND |Firecat Alley Key| AND |Cyclops Lane Key| AND |Colossus Boulevard Key| AND |Book Quest (WC)|"
+      "requires": "|Triton Avenue Key| AND |Firecat Alley Key| AND |Cyclops Lane Key| AND |Colossus Boulevard Key| AND |The Lore You Know (WC)|"
     },
     {
       "name": "[FA-01] Problematic Casting",
@@ -3086,7 +3086,7 @@
       "category": [
         "MB - Book Quest"
       ],
-      "requires": "|Book Quest (MB)|"
+      "requires": "|Reading into the Past (MB)|"
     },
     {
       "name": "History Book 2 - Chelsea Court",
@@ -3094,7 +3094,7 @@
       "category": [
         "MB - Book Quest"
       ],
-      "requires": "|Book Quest (MB)|"
+      "requires": "|Reading into the Past (MB)|"
     },
     {
       "name": "History Book 3 - The Ironworks",
@@ -3102,7 +3102,7 @@
       "category": [
         "MB - Book Quest"
       ],
-      "requires": "|Book Quest (MB)|"
+      "requires": "|Reading into the Past (MB)|"
     },
     {
       "name": "History Book 4 - Newgate Prison",
@@ -3110,7 +3110,7 @@
       "category": [
         "MB - Book Quest"
       ],
-      "requires": "|Book Quest (MB)|"
+      "requires": "|Reading into the Past (MB)|"
     },
     {
       "name": "History Book 5 - Knight's Court",
@@ -3118,7 +3118,7 @@
       "category": [
         "MB - Book Quest"
       ],
-      "requires": "|Book Quest (MB)|"
+      "requires": "|Reading into the Past (MB)|"
     },
     {
       "name": "History Book 6 - Katzenstein's Lab",
@@ -3126,7 +3126,7 @@
       "category": [
         "MB - Book Quest"
       ],
-      "requires": "|Book Quest (MB)|"
+      "requires": "|Reading into the Past (MB)|"
     },
     {
       "name": "History Book 7 - Big Ben",
@@ -3134,7 +3134,7 @@
       "category": [
         "MB - Book Quest"
       ],
-      "requires": "|Book Quest (MB)|"
+      "requires": "|Reading into the Past (MB)|"
     },
     {
       "name": "[KC-01] Catnapped!",
@@ -3310,7 +3310,7 @@
       "category": [
         "WC - Book Quest"
       ],
-      "requires": "|Book Quest (WC)|"
+      "requires": "|The Lore You Know (WC)|"
     },
     {
       "name": "History of Magic 2 - Cyclops Lane",
@@ -3318,7 +3318,7 @@
       "category": [
         "WC - Book Quest"
       ],
-      "requires": "|Book Quest (WC)|"
+      "requires": "|The Lore You Know (WC)|"
     },
     {
       "name": "History of Magic 3 - Firecat Alley",
@@ -3326,7 +3326,7 @@
       "category": [
         "WC - Book Quest"
       ],
-      "requires": "|Book Quest (WC)|"
+      "requires": "|The Lore You Know (WC)|"
     },
     {
       "name": "History of Magic 4 - Triton Avenue",
@@ -3334,7 +3334,7 @@
       "category": [
         "WC - Book Quest"
       ],
-      "requires": "|Book Quest (WC)|"
+      "requires": "|The Lore You Know (WC)|"
     },
     {
       "name": "History of Magic 6 - Haunted Cave",
@@ -3342,7 +3342,7 @@
       "category": [
         "WC - Book Quest"
       ],
-      "requires": "|Book Quest (WC)| AND |Firecat Alley Key| AND |Cyclops Lane Key|"
+      "requires": "|The Lore You Know (WC)| AND |Firecat Alley Key| AND |Cyclops Lane Key|"
     },
     {
       "name": "History of Magic 5 - Olde Town",
@@ -3350,7 +3350,7 @@
       "category": [
         "WC - Book Quest"
       ],
-      "requires": "|Book Quest (WC)| AND |Firecat Alley Key| AND |Cyclops Lane Key| AND |Triton Avenue Key|"
+      "requires": "|The Lore You Know (WC)| AND |Firecat Alley Key| AND |Cyclops Lane Key| AND |Triton Avenue Key|"
     },
     {
       "name": "History of Magic 7 - Colossus Boulevard",
@@ -3358,7 +3358,7 @@
       "category": [
         "WC - Book Quest"
       ],
-      "requires": "|Book Quest (WC)|"
+      "requires": "|The Lore You Know (WC)|"
     },
     {
       "region": "Cyclops Lane Sidequests",
@@ -6124,6 +6124,312 @@
         "WS - Pegasus Place Enemies"
       ],
       "requires": ""
+    },
+    {
+      "name": "[TC-10] Cantrips101",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "WC - The Commons Side Quests"
+      ],
+      "requires": "|The Commons Side Quest Key|"
+    },
+    {
+      "name": "[PA-01] Cantrips102",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|The Commons Side Quest Key|"
+    },
+    {
+      "name": "[PA-02] All That Glitters...",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-03] Confess Yourself",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-04] Crime Does Not Pay",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-05] Chatty Chatterly",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-06] Bookhounds of Pigswick",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-07] In the Stacks",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-08] Field Studies",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-09] Just Winging It",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key| AND |Tanglewood Way Key|"
+    },
+    {
+      "name": "[PA-10] My Diary",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-11] Picking Flowers",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key| AND |Tanglewood Way Key|"
+    },
+    {
+      "name": "[PA-12] Floral Derangement",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key| AND |Tanglewood Way Key|"
+    },
+    {
+      "name": "[PA-13] Teacher's Pet",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key| AND |Tanglewood Way Key|"
+    },
+    {
+      "name": "[PA-14] The Brunching Club",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-15] The Detour Guide",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-16] Lost Sheep",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "[PA-17] Truce Be Told",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pigswick Academy Side Quests"
+      ],
+      "requires": "|Pegasus Place Key|"
+    },
+    {
+      "name": "Pigswick Papers - Crystal Tower",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "WS - Book Quest"
+      ],
+      "requires": "|The Pigswick Papers (WS)|"
+    },
+    {
+      "name": "Pigswick Papers - Tournament Hall",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "WS - Book Quest"
+      ],
+      "requires": "|The Pigswick Papers (WS)|"
+    },
+    {
+      "name": "Pigswick Papers - Library Archives",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Book Quest"
+      ],
+      "requires": "|The Pigswick Papers (WS)| AND |Pegasus Place Key|"
+    },
+    {
+      "name": "Pigswick Papers - Lord Bramble's Tower",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "WS - Book Quest"
+      ],
+      "requires": "|The Pigswick Papers (WS)|"
+    },
+    {
+      "name": "Wallflower - Pigswick Academy",
+      "region": "Pigswick Academy",
+      "category": [
+        "Wysteria",
+        "WS - The Wallflowers (Zeke)"
+      ],
+      "requires": "|The Wallflowers (WS)|"
+    },
+    {
+      "name": "Wallflower - Pegasus Place",
+      "region": "Pegasus Place",
+      "category": [
+        "Wysteria",
+        "WS - The Wallflowers (Zeke)"
+      ],
+      "requires": "|The Wallflowers (WS)|"
+    },
+    {
+      "name": "Wallflower - Tanglewood Way",
+      "region": "Tanglewood Way",
+      "category": [
+        "Wysteria",
+        "WS - The Wallflowers (Zeke)"
+      ],
+      "requires": "|The Wallflowers (WS)|"
+    },
+    {
+      "name": "Wallflower - Library Archives",
+      "region": "Pigswick Academy Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - The Wallflowers (Zeke)"
+      ],
+      "requires": "|The Wallflowers (WS)| AND |Pegasus Place Key|"
+    },
+    {
+      "name": "[PP-01] Shear Madness",
+      "region": "Pegasus Place Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pegasus Place Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[PP-02] Don't Drink the Water",
+      "region": "Pegasus Place Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pegasus Place Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[PP-03] Time to Leave",
+      "region": "Pegasus Place Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pegasus Place Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[PP-04] Playing Fetch",
+      "region": "Pegasus Place Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pegasus Place Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[PP-05] Weed Control",
+      "region": "Pegasus Place Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pegasus Place Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[PP-06] Everything's Vine",
+      "region": "Pegasus Place Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pegasus Place Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[PP-07] Tip-Topiary",
+      "region": "Pegasus Place Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pegasus Place Side Quests"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "[PP-08] Fast Eddie",
+      "region": "Pegasus Place Sidequests",
+      "category": [
+        "Wysteria",
+        "WS - Pegasus Place Side Quests"
+      ],
+      "requires": "|Tanglewood Way Key|"
     }
   ]
 }
