@@ -1356,7 +1356,7 @@
       "name": "[GH-03] Grizzleheim",
       "region": "Northguard",
       "category": [
-        "GH - Northguard Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1364,7 +1364,7 @@
       "name": "[GH-04] I'm with the Band",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Northguard Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1372,7 +1372,7 @@
       "name": "[GH-05] Face Your Fate",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1380,7 +1380,7 @@
       "name": "[GH-06] Spiritual Father",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1388,7 +1388,7 @@
       "name": "[GH-07] A Lesson in Manners",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1396,7 +1396,7 @@
       "name": "[GH-08] Bear Behind Bars",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1404,7 +1404,7 @@
       "name": "[GH-09] My Brother's Enemy",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1412,7 +1412,7 @@
       "name": "[GH-10] Making the Blade",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1420,7 +1420,7 @@
       "name": "[GH-11] Hammer and Tongs",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1428,7 +1428,7 @@
       "name": "[GH-12] Metal Health",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1436,7 +1436,7 @@
       "name": "[GH-13] The Spider Queen",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1444,7 +1444,7 @@
       "name": "[GH-14] Thrice-Blessed Blade",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1452,7 +1452,7 @@
       "name": "[GH-15] The Sword is Forged",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1460,7 +1460,7 @@
       "name": "[GH-16] Watch Your Back",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1468,7 +1468,7 @@
       "name": "[GH-17] The Gates of Draugarth",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1476,7 +1476,7 @@
       "name": "[GH-18] Fate Awaits",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1484,7 +1484,7 @@
       "name": "[GH-19] Immigrant Song",
       "region": "Savarstaad Pass",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1492,7 +1492,7 @@
       "name": "[GH-20] Lending a Paw",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Savarstaad Pass Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1500,7 +1500,7 @@
       "name": "[GH-21] Hunter-Gatherer",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Vigrid Roughland Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1508,7 +1508,7 @@
       "name": "[GH-22] Bears in the Woods",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Vigrid Roughland Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1516,7 +1516,7 @@
       "name": "[GH-23] Wolf Scouts",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Vigrid Roughland Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1524,7 +1524,7 @@
       "name": "[GH-24] Grimnir and Bear It",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Vigrid Roughland Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1532,7 +1532,7 @@
       "name": "[GH-25] That Old Ice Magic",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Vigrid Roughland Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1540,7 +1540,7 @@
       "name": "[GH-26] Nine is Enough",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Vigrid Roughland Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1548,7 +1548,7 @@
       "name": "[GH-27] Grendel's List",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Vigrid Roughland Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1556,7 +1556,7 @@
       "name": "[GH-28] The Eye of Truth",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Vigrid Roughland Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1564,7 +1564,7 @@
       "name": "[GH-29] Finding Ivar",
       "region": "Vigrid Roughland",
       "category": [
-        "GH - Vigrid Roughland Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1572,7 +1572,7 @@
       "name": "[GH-30] Holm Sweet Holm",
       "region": "Frostholm",
       "category": [
-        "GH - Frostholm Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1580,7 +1580,7 @@
       "name": "[GH-31] The Traitor Within",
       "region": "Frostholm",
       "category": [
-        "GH - Frostholm Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1588,7 +1588,7 @@
       "name": "[GH-32] Acting Boarish",
       "region": "Frostholm",
       "category": [
-        "GH - Frostholm Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1596,7 +1596,7 @@
       "name": "[GH-33] The Eye Has It",
       "region": "Frostholm",
       "category": [
-        "GH - Frostholm Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1604,7 +1604,7 @@
       "name": "[GH-34] Full Grizzle Jacket",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1612,7 +1612,7 @@
       "name": "[GH-35] One in the Snout",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1620,7 +1620,7 @@
       "name": "[GH-36] Throwing Stones",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1628,7 +1628,7 @@
       "name": "[GH-37] Wolves at the Gate",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1636,7 +1636,7 @@
       "name": "[GH-38] A Wolf Among Bears",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1644,7 +1644,7 @@
       "name": "[GH-39] The Bear Truth",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1652,7 +1652,7 @@
       "name": "[GH-40] Healing Helping",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1660,7 +1660,7 @@
       "name": "[GH-41] Walking Wounded",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1668,7 +1668,7 @@
       "name": "[GH-42] Leaders of the Pack",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1676,7 +1676,7 @@
       "name": "[GH-43] Where Wolves?",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1684,7 +1684,7 @@
       "name": "[GH-44] Clean Them Out",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1692,7 +1692,7 @@
       "name": "[GH-45] Grendel with Care",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1700,7 +1700,7 @@
       "name": "[GH-46] Good Eats",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1708,7 +1708,7 @@
       "name": "[GH-47] From Dusk the Dawn",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1716,7 +1716,7 @@
       "name": "[GH-48] On Second Thought...",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1724,7 +1724,7 @@
       "name": "[GH-49] All is Revealed",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
@@ -1732,7 +1732,7 @@
       "name": "[GH-50] The King and I",
       "region": "Mirkholm Keep",
       "category": [
-        "GH - Mirkholm Keep Quests"
+        "*World GH - Grizzleheim Storyline*"
       ],
       "requires": ""
     },
