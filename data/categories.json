@@ -8,11 +8,29 @@
     ],
     "hidden": true
   },
+  "Progressive Street Keys": {
+    "yaml_option": [
+      "progressivetravel"
+    ],
+    "hidden": false
+  },
+  "Wizard City Streets": {
+    "yaml_option": [
+      "!progressivetravel"
+    ],
+    "hidden": false
+  },
   "Krokotopia Enemies": {
     "yaml_option": [
       "enemysanity"
     ],
     "hidden": true
+  },
+  "Krokotopia Streets": {
+    "yaml_option": [
+      "!progressivetravel"
+    ],
+    "hidden": false
   },
   "Marleybone Enemies": {
     "yaml_option": [
@@ -20,12 +38,25 @@
     ],
     "hidden": true
   },
+  "Marleybone Streets": {
+    "yaml_option": [
+      "!progressivetravel"
+    ],
+    "hidden": false
+  },
   "Grizzleheim Enemies": {
     "yaml_option": [
       "enemysanity",
       "grizzleheim"
     ],
     "hidden": true
+  },
+  "Grizzleheim Streets": {
+    "yaml_option": [
+      "!progressivetravel",
+      "grizzleheim"
+    ],
+    "hidden": false
   },
   "Kembaalung Enemies": {
     "yaml_option": [
@@ -40,6 +71,13 @@
       "wysteria"
     ],
     "hidden": true
+  },
+  "Wysteria Streets": {
+    "yaml_option": [
+      "!progressivetravel",
+      "wysteria"
+    ],
+    "hidden": false
   },
   "Wysteria": {
     "yaml_option": [
