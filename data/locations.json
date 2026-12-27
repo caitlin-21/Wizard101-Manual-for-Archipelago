@@ -1362,7 +1362,7 @@
     },
     {
       "name": "[GH-04] I'm with the Band",
-      "region": "Northguard",
+      "region": "Savarstaad Pass",
       "category": [
         "GH - Northguard Quests"
       ],
@@ -1490,7 +1490,7 @@
     },
     {
       "name": "[GH-20] Lending a Paw",
-      "region": "Savarstaad Pass",
+      "region": "Vigrid Roughland",
       "category": [
         "GH - Savarstaad Pass Quests"
       ],
@@ -2209,7 +2209,7 @@
       "requires": ""
     },
     {
-      "name": "[TO-17] A Task At Hand",
+      "name": "[TO-16] A Task At Hand",
       "region": "The Oasis Sidequests",
       "category": [
         "KT - The Oasis Side Quests"
@@ -2441,6 +2441,22 @@
       "requires": "|The Oasis Side Quest Key|"
     },
     {
+      "name": "[RW-02] Delivery for Mindy",
+      "region": "Krokosphinx",
+      "category": [
+        "WC - Ravenwood Side Quests"
+      ],
+      "requires": "|The Oasis Side Quest Key| AND |Colossus Boulevard Key|"
+    },
+    {
+      "name": "[CB-15] A Maze-ing Surprise",
+      "region": "Krokosphinx",
+      "category": [
+        "WC - Colossus Boulevard Quests"
+      ],
+      "requires": "|The Oasis Side Quest Key| AND |Colossus Boulevard Key|"
+    },
+    {
       "name": "[TO-06] Trip to the Library",
       "region": "The Oasis Sidequests",
       "category": [
@@ -2505,28 +2521,52 @@
       "requires": ""
     },
     {
-      "name": "[TO-14] Dig It!",
+      "name": "[TC-11] Dig It",
+      "region": "Trip to the Library",
+      "category": [
+        "KT - The Commons Side Quests"
+      ],
+      "requires": "|The Commons Side Quest Key|"
+    },
+    {
+      "name": "[TO-14] Here Ya Go",
       "region": "Trip to the Library",
       "category": [
         "KT - The Oasis Side Quests"
       ],
-      "requires": ""
+      "requires": "|The Commons Side Quest Key|"
     },
     {
-      "name": "[TO-15] Here Ya Go",
-      "region": "Trip to the Library",
-      "category": [
-        "KT - The Oasis Side Quests"
-      ],
-      "requires": ""
-    },
-    {
-      "name": "[TO-16] Tome of the Fang",
+      "name": "[TO-15] Tome of the Fang",
       "region": "Vault of Ice",
       "category": [
         "KT - The Oasis Side Quests"
       ],
       "requires": "|The Oasis Side Quest Key|"
+    },
+    {
+      "name": "[TO-21] Shop Shop 'Til You Drop",
+      "region": "Vault of Ice",
+      "category": [
+        "KT - The Oasis Side Quests"
+      ],
+      "requires": "|The Oasis Side Quest Key|"
+    },
+    {
+      "name": "[SD-03] Hanging In There",
+      "region": "Vault of Ice",
+      "category": [
+        "WC - Shopping District Side Quests"
+      ],
+      "requires": "|The Oasis Side Quest Key| AND |Colossus Boulevard Key|"
+    },
+    {
+      "name": "[CB-14] Shop Shop Never Stop",
+      "region": "Vault of Ice",
+      "category": [
+        "WC - Colossus Boulevard Quests"
+      ],
+      "requires": "|The Oasis Side Quest Key| AND |Colossus Boulevard Key|"
     },
     {
       "name": "[DFT-01] My Brother's Keeper",
@@ -2646,7 +2686,7 @@
       "category": [
         "KT - Ahnic Family Tomb Side Quests"
       ],
-      "requires": ""
+      "requires": "|Djeserit Family Tomb Side Quest Key|"
     },
     {
       "name": "[AFT-05] The Bonekeeper",
@@ -3433,6 +3473,14 @@
       "requires": "|Golem Court Key|"
     },
     {
+      "name": "[OT-03] Wizards in the Mist",
+      "region": "Olde Town Sidequests",
+      "category": [
+        "WC - Olde Town Side Quests"
+      ],
+      "requires": "{YamlDisabled(reagentsanity)} OR ({YamlEnabled(reagentsanity)} AND |Reagent Bag|)"
+    },
+    {
       "name": "[TC-02] City Tour",
       "region": "The Commons Sidequests",
       "category": [
@@ -3481,7 +3529,7 @@
       "requires": "|The Commons Side Quest Key|"
     },
     {
-      "name": "[TO-18] Updating the News",
+      "name": "[TO-17] Updating the News",
       "region": "The Oasis Sidequests",
       "category": [
         "KT - The Oasis Side Quests"
@@ -3633,7 +3681,7 @@
       "requires": ""
     },
     {
-      "name": "[TO-19] Lost Beagle",
+      "name": "[TO-18] Lost Beagle",
       "region": "Kembaalung Village",
       "category": [
         "KT - The Oasis Side Quests",
@@ -3642,7 +3690,7 @@
       "requires": ""
     },
     {
-      "name": "[TO-20] Carry That Wheat",
+      "name": "[TO-19] Carry That Wheat",
       "region": "Kembaalung Village",
       "category": [
         "KT - The Oasis Side Quests",
@@ -3651,7 +3699,7 @@
       "requires": ""
     },
     {
-      "name": "[TO-21] Charter the Dragon",
+      "name": "[TO-20] Charter the Dragon",
       "region": "Kembaalung Village",
       "category": [
         "KT - The Oasis Side Quests",
@@ -3782,15 +3830,15 @@
       "category": [
         "Wizard City Enemies",
         "WC - Olde Town Enemies",
-        "WC-Triton Avenue Enemies",
-        "WC-Firecat Alley Enemies",
-        "WC-Dark Cave Enemies"
+        "WC - Triton Avenue Enemies",
+        "WC - Firecat Alley Enemies",
+        "WC - Dark Cave Enemies"
       ],
       "requires": "|Triton Avenue Key| OR |Cyclops Lane Key| OR |Firecat Alley Key|"
     },
     {
       "name": "Roberto",
-      "region": "Olde Town",
+      "region": "Unicorn Way Sidequests",
       "category": [
         "Wizard City Enemies",
         "WC - Olde Town Enemies"
@@ -5219,15 +5267,6 @@
       "requires": ""
     },
     {
-      "name": "Rags O'Leary",
-      "region": "The Ironworks",
-      "category": [
-        "Marleybone Enemies",
-        "MB - The Ironworks Enemies"
-      ],
-      "requires": ""
-    },
-    {
       "name": "Scrounger",
       "region": "The Ironworks",
       "category": [
@@ -5310,6 +5349,15 @@
     },
     {
       "name": "Tomb Roamer",
+      "region": "Newgate Prison",
+      "category": [
+        "Marleybone Enemies",
+        "MB - Newgate Prison Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Agony Wraith",
       "region": "Newgate Prison",
       "category": [
         "Marleybone Enemies",
@@ -5482,6 +5530,15 @@
     },
     {
       "name": "Bellows",
+      "region": "Royal Museum",
+      "category": [
+        "Marleybone Enemies",
+        "MB - Royal Museum Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Nightmare Spirit",
       "region": "Royal Museum",
       "category": [
         "Marleybone Enemies",
@@ -6716,7 +6773,7 @@
     },
     {
       "name": "Lore of the Runes - Throne Room",
-      "region": "Northguard",
+      "region": "Mirkholm Keep",
       "category": [
         "Grizzleheim",
         "GH - Book Quest"
@@ -6873,7 +6930,7 @@
     },
     {
       "name": "Frithir",
-      "region": "Savarstaad Pass",
+      "region": "Savarstaad Pass Sidequests",
       "category": [
         "Grizzleheim",
         "Grizzleheim Enemies",
@@ -7003,16 +7060,36 @@
     },
     {
       "name": "Wildroot",
-      "region": "Savarstaad Pass Sidequests",
+      "region": "Northguard Sidequests",
       "category": [
         "Grizzleheim",
         "Grizzleheim Enemies",
         "GH - Savarstaad Pass Enemies"
       ],
-      "requires": ""
+      "requires": "|Savarstaad Pass Key|"
     },
     {
       "name": "Decaying Bogwalker",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Forgotten Clansman",
+      "region": "Vigrid Roughland",
+      "category": [
+        "Grizzleheim",
+        "Grizzleheim Enemies",
+        "GH - Vigrid Roughland Enemies"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Ragnar Stormbrow",
       "region": "Vigrid Roughland",
       "category": [
         "Grizzleheim",
