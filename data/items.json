@@ -240,14 +240,6 @@
       "progression": true
     },
     {
-      "count": 1,
-      "name": "Barkingham Palace Key",
-      "category": [
-        "Marleybone Streets"
-      ],
-      "progression": true
-    },
-    {
       "count": "7",
       "name": "Progressive Pip Cost",
       "category": [
@@ -868,7 +860,7 @@
       "filler": true
     },
     {
-      "count": 62,
+      "count": 63,
       "name": "Marleybone Monster Animus",
       "category": [
         "Monster Anima",
@@ -895,7 +887,7 @@
       "filler": true
     },
     {
-      "count": 49,
+      "count": 51,
       "name": "Grizzleheim Monster Animus",
       "category": [
         "Monster Anima",
