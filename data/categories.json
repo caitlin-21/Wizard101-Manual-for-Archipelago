@@ -15,10 +15,14 @@
     "hidden": false
   },
   "Wizard City Streets": {
+    "yaml_option": [],
+    "hidden": false
+  },
+  "Wizard City Individual Streets": {
     "yaml_option": [
       "!progressivetravel"
     ],
-    "hidden": false
+    "hidden": true
   },
   "Krokotopia Enemies": {
     "yaml_option": [

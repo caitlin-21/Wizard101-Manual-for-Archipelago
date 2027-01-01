@@ -90,7 +90,8 @@
       "count": 1,
       "name": "Triton Avenue Key",
       "category": [
-        "Wizard City Streets"
+        "Wizard City Streets",
+        "Wizard City Individual Streets"
       ],
       "progression": true
     },
@@ -98,7 +99,8 @@
       "count": 1,
       "name": "Firecat Alley Key",
       "category": [
-        "Wizard City Streets"
+        "Wizard City Streets",
+        "Wizard City Individual Streets"
       ],
       "progression": true
     },
@@ -106,7 +108,8 @@
       "count": 1,
       "name": "Cyclops Lane Key",
       "category": [
-        "Wizard City Streets"
+        "Wizard City Streets",
+        "Wizard City Individual Streets"
       ],
       "progression": true
     },
