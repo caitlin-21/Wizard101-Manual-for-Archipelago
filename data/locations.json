@@ -90,7 +90,7 @@
       "category": [
         "*World 1 - Wizard City Storyline*"
       ],
-      "requires": "|Cyclops Lane Key|"
+      "requires": "(|Cyclops Lane Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[WC-17] Putting Out the Fire!",
@@ -98,7 +98,7 @@
       "category": [
         "*World 1 - Wizard City Storyline*"
       ],
-      "requires": "|Firecat Alley Key|"
+      "requires": "(|Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[WC-24] Trouble on Triton Avenue",
@@ -106,7 +106,7 @@
       "category": [
         "*World 1 - Wizard City Storyline*"
       ],
-      "requires": "|Triton Avenue Key|"
+      "requires": "(|Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[WC-12] A Stroll With Trolls",
@@ -274,7 +274,7 @@
       "category": [
         "*World 1 - Wizard City Storyline*"
       ],
-      "requires": "|Triton Avenue Key| AND |Firecat Alley Key| AND |Cyclops Lane Key|"
+      "requires": "(|Triton Avenue Key| AND |Firecat Alley Key| AND |Cyclops Lane Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[WC-35] Throwing Nightshade",
@@ -282,7 +282,7 @@
       "category": [
         "*World 1 - Wizard City Storyline*"
       ],
-      "requires": "|Cyclops Lane Key| AND |Firecat Alley Key|"
+      "requires": "(|Cyclops Lane Key| AND |Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[WC-36] Things and Stuff",
@@ -290,7 +290,7 @@
       "category": [
         "*World 1 - Wizard City Storyline*"
       ],
-      "requires": "|Cyclops Lane Key| AND |Firecat Alley Key|"
+      "requires": "(|Cyclops Lane Key| AND |Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[WC-37] Take a Walk on the Nightside",
@@ -298,7 +298,7 @@
       "category": [
         "*World 1 - Wizard City Storyline*"
       ],
-      "requires": "|Cyclops Lane Key| AND |Firecat Alley Key|"
+      "requires": "(|Cyclops Lane Key| AND |Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[KT-01] A Whole New World",
@@ -1341,7 +1341,7 @@
         "WC - Olde Town Side Quests",
         "Grizzleheim"
       ],
-      "requires": "|Grizzleheim World Key| AND |Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key|"
+      "requires": "|Grizzleheim World Key| AND ((|Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|))"
     },
     {
       "name": "[GH-02] Trade Voyage",
@@ -1350,7 +1350,7 @@
         "WC - Olde Town Side Quests",
         "Grizzleheim"
       ],
-      "requires": "|Grizzleheim World Key| AND |Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key|"
+      "requires": "|Grizzleheim World Key| AND ((|Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|))"
     },
     {
       "name": "[GH-03] Grizzleheim",
@@ -2030,7 +2030,7 @@
       "category": [
         "WC - The Commons Side Quests"
       ],
-      "requires": "|Triton Avenue Key| AND |Firecat Alley Key| AND |Cyclops Lane Key| AND |Colossus Boulevard Key| AND |The Lore You Know (WC)|"
+      "requires": "((|Triton Avenue Key| AND |Firecat Alley Key| AND |Cyclops Lane Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)) AND |Colossus Boulevard Key| AND |The Lore You Know (WC)|"
     },
     {
       "name": "[FA-01] Problematic Casting",
@@ -2166,7 +2166,7 @@
       "category": [
         "WC - Golem Court Quests"
       ],
-      "requires": "|Triton Avenue Key|"
+      "requires": "(|Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[GC-05] Ready, Aim, Shoot!",
@@ -2174,7 +2174,7 @@
       "category": [
         "WC - Golem Court Quests"
       ],
-      "requires": "|Triton Avenue Key|"
+      "requires": "(|Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[RH-01] Hammering it Out",
@@ -2214,7 +2214,7 @@
       "category": [
         "KT - The Oasis Side Quests"
       ],
-      "requires": "|Royal Hall Key| AND |Royal Hall Side Quest Key|"
+      "requires": "|Royal Hall Side Quest Key| AND ((|Royal Hall Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:2|))"
     },
     {
       "name": "[RH-06] Find the Equipment",
@@ -2406,7 +2406,7 @@
       "category": [
         "KT - The Oasis Side Quests"
       ],
-      "requires": "|Royal Hall Key|"
+      "requires": "(|Royal Hall Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:2|)"
     },
     {
       "name": "[TO-02] Thirst Day",
@@ -2414,7 +2414,7 @@
       "category": [
         "KT - The Oasis Side Quests"
       ],
-      "requires": "|Royal Hall Key|"
+      "requires": "(|Royal Hall Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:2|)"
     },
     {
       "name": "[TO-03] Chamber Aid",
@@ -2422,7 +2422,7 @@
       "category": [
         "KT - The Oasis Side Quests"
       ],
-      "requires": "|Royal Hall Key| AND |Chamber of Fire Key|"
+      "requires": "(|Royal Hall Key| AND |Chamber of Fire Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:3|)"
     },
     {
       "name": "[TO-04] Lucky Charmed",
@@ -2430,7 +2430,7 @@
       "category": [
         "KT - The Oasis Side Quests"
       ],
-      "requires": "|Royal Hall Key| AND |Chamber of Fire Key|"
+      "requires": "(|Royal Hall Key| AND |Chamber of Fire Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:3|)"
     },
     {
       "name": "[TO-05] Gem In The Rough",
@@ -2814,7 +2814,7 @@
       "category": [
         "MB - Hyde Park Side Quests"
       ],
-      "requires": "|Chelsea Court Key|"
+      "requires": "(|Chelsea Court Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:11|)"
     },
     {
       "name": "[HP-04] Crazy Cats",
@@ -3102,7 +3102,7 @@
       "category": [
         "MB - Regent's Square Side Quests"
       ],
-      "requires": "|Newgate Prison Key|"
+      "requires": "(|Newgate Prison Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:13|)"
     },
     {
       "name": "[RS-15] Party Smarty!",
@@ -3110,7 +3110,7 @@
       "category": [
         "MB - Regent's Square Side Quests"
       ],
-      "requires": "|Newgate Prison Key| AND |Knight's Court Key|"
+      "requires": "(|Newgate Prison Key| AND |Knight's Court Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:14|)"
     },
     {
       "name": "[RS-16] Fiddle Riddle",
@@ -3118,7 +3118,7 @@
       "category": [
         "MB - Regent's Square Side Quests"
       ],
-      "requires": "|Newgate Prison Key| AND |Knight's Court Key|"
+      "requires": "(|Newgate Prison Key| AND |Knight's Court Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:14|)"
     },
     {
       "name": "History Book 1 - Hyde Park",
@@ -3382,7 +3382,7 @@
       "category": [
         "WC - Book Quest"
       ],
-      "requires": "|The Lore You Know (WC)| AND |Firecat Alley Key| AND |Cyclops Lane Key|"
+      "requires": "|The Lore You Know (WC)| AND ((|Firecat Alley Key| AND |Cyclops Lane Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|))"
     },
     {
       "name": "History of Magic 5 - Olde Town",
@@ -3390,7 +3390,7 @@
       "category": [
         "WC - Book Quest"
       ],
-      "requires": "|The Lore You Know (WC)| AND |Firecat Alley Key| AND |Cyclops Lane Key| AND |Triton Avenue Key|"
+      "requires": "|The Lore You Know (WC)| AND ((|Firecat Alley Key| AND |Cyclops Lane Key| AND |Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|))"
     },
     {
       "name": "History of Magic 7 - Colossus Boulevard",
@@ -3422,7 +3422,7 @@
       "category": [
         "WC - Shopping District Side Quests"
       ],
-      "requires": "|Triton Avenue Key|"
+      "requires": "(|Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[CL-03] Mad Maximus",
@@ -3462,7 +3462,7 @@
       "category": [
         "WC - Olde Town Side Quests"
       ],
-      "requires": "|Firecat Alley Key| AND |Triton Avenue Key| AND |Cyclops Lane Key|"
+      "requires": "(|Firecat Alley Key| AND |Triton Avenue Key| AND |Cyclops Lane Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[OT-02] Walkabout",
@@ -3510,7 +3510,7 @@
       "category": [
         "WC - The Commons Side Quests"
       ],
-      "requires": "|Triton Avenue Key|"
+      "requires": "(|Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[TC-06] Penny For Your Thoughts",
@@ -3518,7 +3518,7 @@
       "category": [
         "WC - The Commons Side Quests"
       ],
-      "requires": "|Triton Avenue Key| AND (|Firecat Alley Key| OR |Cyclops Lane Key|)"
+      "requires": "(|Firecat Alley Key| AND |Triton Avenue Key| AND |Cyclops Lane Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "[TC-07] Spellements101",
@@ -3534,7 +3534,7 @@
       "category": [
         "KT - The Oasis Side Quests"
       ],
-      "requires": "|Royal Hall Key| AND |Chamber of Fire Key| AND |Palace of Fire Key|"
+      "requires": "(|Royal Hall Key| AND |Chamber of Fire Key| AND |Palace of Fire Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:4|)"
     },
     {
       "name": "[TC-08] Sell Out",
@@ -3542,7 +3542,7 @@
       "category": [
         "WC - The Commons Side Quests"
       ],
-      "requires": "|The Commons Side Quest Key| AND |Royal Hall Key| AND |Chamber of Fire Key| AND |Palace of Fire Key|"
+      "requires": "|The Commons Side Quest Key| AND ((|Royal Hall Key| AND |Chamber of Fire Key| AND |Palace of Fire Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:4|))"
     },
     {
       "name": "[TC-09] Raging Rumors",
@@ -3550,7 +3550,7 @@
       "category": [
         "WC - The Commons Side Quests"
       ],
-      "requires": "|The Commons Side Quest Key| AND |Royal Hall Key| AND |Chamber of Fire Key| AND |Palace of Fire Key|"
+      "requires": "|The Commons Side Quest Key| AND ((|Royal Hall Key| AND |Chamber of Fire Key| AND |Palace of Fire Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:4|))"
     },
     {
       "name": "[RW-01] What's in Store",
@@ -3558,7 +3558,7 @@
       "category": [
         "WC - Ravenwood Side Quests"
       ],
-      "requires": "|Royal Hall Key| AND |Royal Hall Side Quest Key|"
+      "requires": "((|Royal Hall Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:2|)) AND |Royal Hall Side Quest Key|"
     },
     {
       "name": "[SD-02] Finding the Fire",
@@ -3566,7 +3566,7 @@
       "category": [
         "WC - Shopping District Side Quests"
       ],
-      "requires": "|Royal Hall Key| AND |Royal Hall Side Quest Key| AND |Golem Court Key|"
+      "requires": "((|Royal Hall Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:2|)) AND |Royal Hall Side Quest Key| AND |Golem Court Key|"
     },
     {
       "name": "Play Dance Game",
@@ -3822,7 +3822,7 @@
         "Wizard City Enemies",
         "WC - Olde Town Enemies"
       ],
-      "requires": "|Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key|"
+      "requires": "(|Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "Haunted Minion",
@@ -3834,7 +3834,7 @@
         "WC - Firecat Alley Enemies",
         "WC - Dark Cave Enemies"
       ],
-      "requires": "|Triton Avenue Key| OR |Cyclops Lane Key| OR |Firecat Alley Key|"
+      "requires": "(|Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "Roberto",
@@ -3843,7 +3843,7 @@
         "Wizard City Enemies",
         "WC - Olde Town Enemies"
       ],
-      "requires": "|Triton Avenue Key|"
+      "requires": "(|Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "Electric Eel",
@@ -3861,7 +3861,7 @@
         "Wizard City Enemies",
         "WC - Triton Avenue Enemies"
       ],
-      "requires": "|Cyclops Lane Key| AND |Cyclops Lane Side Quest Key|"
+      "requires": "((|Cyclops Lane Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)) AND |Cyclops Lane Side Quest Key|"
     },
     {
       "name": "Fear of Fire",
@@ -3870,7 +3870,7 @@
         "Wizard City Enemies",
         "WC - Unicorn Way Enemies"
       ],
-      "requires": "|Cyclops Lane Key| AND |Cyclops Lane Side Quest Key|"
+      "requires": "((|Cyclops Lane Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)) AND |Cyclops Lane Side Quest Key|"
     },
     {
       "name": "Kraken",
@@ -3889,7 +3889,7 @@
         "WC - Triton Avenue Enemies",
         "WC - Dark Cave Enemies"
       ],
-      "requires": "|Triton Avenue Key| OR |Cyclops Lane Key| OR |Firecat Alley Key|"
+      "requires": "((|Triton Avenue Key| OR |Cyclops Lane Key| OR |Firecat Alley Key|) AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "Scarlet Screamer",
@@ -3961,7 +3961,7 @@
         "Wizard City Enemies",
         "WC - Cyclops Lane Enemies"
       ],
-      "requires": "|Triton Avenue Key|"
+      "requires": "(|Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "General Akilles",
@@ -4007,7 +4007,7 @@
         "WC - Firecat Alley Enemies",
         "WC - Dark Cave Enemies"
       ],
-      "requires": "|Cyclops Lane Key| OR |Firecat Alley Key|"
+      "requires": "((|Cyclops Lane Key| OR |Firecat Alley Key|) AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "Fire Elf Hunter",
@@ -4079,7 +4079,7 @@
         "Wizard City Enemies",
         "WC - Dark Cave Enemies"
       ],
-      "requires": "|Triton Avenue Key|"
+      "requires": "(|Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
     },
     {
       "name": "Baron Greebly",
@@ -4206,7 +4206,7 @@
         "KT - Royal Hall Enemies",
         "KT - Grand Arena Enemies"
       ],
-      "requires": "|Royal Hall Side Quest Key| OR (|Chamber of Fire Key| AND |Palace of Fire Key| AND |Hall of Champions Key| AND |Grand Arena Key|)"
+      "requires": "|Royal Hall Side Quest Key| OR ((|Chamber of Fire Key| AND |Palace of Fire Key| AND |Hall of Champions Key| AND |Grand Arena Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:6|))"
     },
     {
       "name": "Nirini Scout",
@@ -4252,7 +4252,7 @@
         "KT - Chamber of Fire Enemies",
         "KT - Palace of Fire Enemies"
       ],
-      "requires": "|The Oasis Side Quest Key| OR |Palace of Fire Key|"
+      "requires": "|The Oasis Side Quest Key| OR ((|Palace of Fire Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:4|))"
     },
     {
       "name": "Flame Servant",
@@ -4595,7 +4595,7 @@
         "KT - Entrance Hall Enemies",
         "KT - Ahnic Family Tomb Enemies"
       ],
-      "requires": "|Entrance Hall Side Quest Key| OR |Krok Family Tombs Key|"
+      "requires": "|Entrance Hall Side Quest Key| OR ((|Krok Family Tombs Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:8|))"
     },
     {
       "name": "Djeserit Dweller",
@@ -4605,7 +4605,7 @@
         "KT - Entrance Hall Enemies",
         "KT - Djeserit Family Tomb Enemies"
       ],
-      "requires": "|Entrance Hall Side Quest Key| OR (|Krok Family Tombs Key|)"
+      "requires": "|Entrance Hall Side Quest Key| OR ((|Krok Family Tombs Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:8|))"
     },
     {
       "name": "Grumish Greataxe",
@@ -4767,7 +4767,7 @@
         "Krokotopia Enemies",
         "KT - Ahnic Family Tomb Enemies"
       ],
-      "requires": "|Ahnic Family Tomb Side Quest Key| OR (|Krok Family Tombs Key| AND |Djeserit Family Tomb Side Quest Key|)"
+      "requires": "|Ahnic Family Tomb Side Quest Key| OR |Djeserit Family Tomb Side Quest Key|"
     },
     {
       "name": "Tomb Guardian",
@@ -5391,7 +5391,7 @@
         "MB - Knight's Court Enemies",
         "MB - Royal Museum Enemies"
       ],
-      "requires": "|Knight's Court Side Quest Key| OR |Royal Museum Key|"
+      "requires": "|Knight's Court Side Quest Key| OR ((|Royal Museum Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:16|))"
     },
     {
       "name": "Burly Troll",
@@ -6207,7 +6207,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-03] Confess Yourself",
@@ -6216,7 +6216,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-04] Crime Does Not Pay",
@@ -6225,7 +6225,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-05] Chatty Chatterly",
@@ -6234,7 +6234,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-06] Bookhounds of Pigswick",
@@ -6243,7 +6243,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-07] In the Stacks",
@@ -6252,7 +6252,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-08] Field Studies",
@@ -6261,7 +6261,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-09] Just Winging It",
@@ -6270,7 +6270,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key| AND |Tanglewood Way Key|"
+      "requires": "(|Pegasus Place Key| AND |Tanglewood Way Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key:2|)"
     },
     {
       "name": "[PA-10] My Diary",
@@ -6279,7 +6279,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-11] Picking Flowers",
@@ -6288,7 +6288,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key| AND |Tanglewood Way Key|"
+      "requires": "(|Pegasus Place Key| AND |Tanglewood Way Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key:2|)"
     },
     {
       "name": "[PA-12] Floral Derangement",
@@ -6297,7 +6297,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key| AND |Tanglewood Way Key|"
+      "requires": "(|Pegasus Place Key| AND |Tanglewood Way Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key:2|)"
     },
     {
       "name": "[PA-13] Teacher's Pet",
@@ -6306,7 +6306,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key| AND |Tanglewood Way Key|"
+      "requires": "(|Pegasus Place Key| AND |Tanglewood Way Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key:2|)"
     },
     {
       "name": "[PA-14] The Brunching Club",
@@ -6315,7 +6315,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-15] The Detour Guide",
@@ -6324,7 +6324,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-16] Lost Sheep",
@@ -6333,7 +6333,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "[PA-17] Truce Be Told",
@@ -6342,7 +6342,7 @@
         "Wysteria",
         "WS - Pigswick Academy Side Quests"
       ],
-      "requires": "|Pegasus Place Key|"
+      "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
     },
     {
       "name": "Pigswick Papers - Crystal Tower",
@@ -6369,7 +6369,7 @@
         "Wysteria",
         "WS - Book Quest"
       ],
-      "requires": "|The Pigswick Papers (WS)| AND |Pegasus Place Key|"
+      "requires": "|The Pigswick Papers (WS)| AND ((|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|))"
     },
     {
       "name": "Pigswick Papers - Lord Bramble's Tower",
@@ -6414,7 +6414,7 @@
         "Wysteria",
         "WS - The Wallflowers (Zeke)"
       ],
-      "requires": "|The Wallflowers (WS)| AND |Pegasus Place Key|"
+      "requires": "|The Wallflowers (WS)| AND ((|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|))"
     },
     {
       "name": "[PP-01] Shear Madness",
@@ -6486,7 +6486,7 @@
         "Wysteria",
         "WS - Pegasus Place Side Quests"
       ],
-      "requires": "|Tanglewood Way Key|"
+      "requires": "(|Tanglewood Way Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key:2|)"
     },
     {
       "name": "Cat Tail",
@@ -6697,7 +6697,7 @@
         "Grizzleheim",
         "GH - Northguard Side Quests"
       ],
-      "requires": "|Savarstaad Pass Key|"
+      "requires": "(|Savarstaad Pass Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Grizzleheim Key|)"
     },
     {
       "name": "[NG-02] Fall Tree Bowers",
@@ -6706,7 +6706,7 @@
         "Grizzleheim",
         "GH - Northguard Side Quests"
       ],
-      "requires": "|Savarstaad Pass Key|"
+      "requires": "(|Savarstaad Pass Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Grizzleheim Key|)"
     },
     {
       "name": "[MK-01] I'm a Lumberjack",
@@ -7066,7 +7066,7 @@
         "Grizzleheim Enemies",
         "GH - Savarstaad Pass Enemies"
       ],
-      "requires": "|Savarstaad Pass Key|"
+      "requires": "(|Savarstaad Pass Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Grizzleheim Key|)"
     },
     {
       "name": "Decaying Bogwalker",

@@ -47,7 +47,7 @@
       "The Oasis",
       "Colossus Boulevard"
     ],
-    "requires": "|Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key|"
+    "requires": "(|Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
   },
   "The Oasis": {
     "connects_to": [
@@ -100,7 +100,7 @@
       "Tanglewood Way",
       "Pegasus Place Sidequests"
     ],
-    "requires": "|Pegasus Place Key|"
+    "requires": "(|Pegasus Place Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key|)"
   },
   "Pegasus Place Sidequests": {
     "connects_to": [],
@@ -108,7 +108,7 @@
   },
   "Tanglewood Way": {
     "connects_to": [],
-    "requires": "|Tanglewood Way Key|"
+    "requires": "(|Tanglewood Way Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Wysteria Key:2|)"
   },
   "Olde Town": {
     "connects_to": [
@@ -128,21 +128,21 @@
       "Dark Cave",
       "Firecat Alley Sidequests"
     ],
-    "requires": "|Firecat Alley Key|"
+    "requires": "(|Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
   },
   "Cyclops Lane": {
     "connects_to": [
       "Dark Cave",
       "Cyclops Lane Sidequests"
     ],
-    "requires": "|Cyclops Lane Key|"
+    "requires": "(|Cyclops Lane Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
   },
   "Triton Avenue": {
     "connects_to": [
       "Haunted Cave",
       "Triton Avenue Sidequests"
     ],
-    "requires": "|Triton Avenue Key|"
+    "requires": "(|Triton Avenue Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
   },
   "Dark Cave": {
     "connects_to": [],
@@ -156,7 +156,7 @@
   },
   "Nightside": {
     "connects_to": [],
-    "requires": "|Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key|"
+    "requires": "(|Triton Avenue Key| AND |Cyclops Lane Key| AND |Firecat Alley Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key|)"
   },
   "Altar of Kings": {
     "connects_to": [
@@ -174,28 +174,28 @@
     "connects_to": [
       "Hall of Champions"
     ],
-    "requires": "|Royal Hall Key| AND |Chamber of Fire Key| AND |Palace of Fire Key|"
+    "requires": "(|Royal Hall Key| AND |Chamber of Fire Key| AND |Palace of Fire Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:4|)"
   },
   "Royal Hall": {
     "connects_to": [
       "Chamber of Fire",
       "Royal Hall Sidequests"
     ],
-    "requires": "|Royal Hall Key|"
+    "requires": "(|Royal Hall Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:2|)"
   },
   "Chamber of Fire": {
     "connects_to": [
       "Palace of Fire",
       "Chamber of Fire Sidequests"
     ],
-    "requires": "|Chamber of Fire Key|"
+    "requires": "(|Chamber of Fire Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:3|)"
   },
   "Palace of Fire": {
     "connects_to": [
       "Krokosphinx",
       "Palace of Fire Sidequests"
     ],
-    "requires": "|Palace of Fire Key|"
+    "requires": "(|Palace of Fire Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:4|)"
   },
   "Kembaalung Village": {
     "connects_to": [],
@@ -205,21 +205,21 @@
     "connects_to": [
       "Grand Arena"
     ],
-    "requires": "|Hall of Champions Key|"
+    "requires": "(|Hall of Champions Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:5|)"
   },
   "Grand Arena": {
     "connects_to": [
       "Vault of Ice",
       "Grand Arena Sidequests"
     ],
-    "requires": "|Grand Arena Key|"
+    "requires": "(|Grand Arena Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:6|)"
   },
   "Ahnic Family Tomb": {
     "connects_to": [
       "Djeserit Family Tomb",
       "Ahnic Sidequests"
     ],
-    "requires": "|Krok Family Tombs Key|"
+    "requires": "(|Krok Family Tombs Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:8|)"
   },
   "Djeserit Family Tomb": {
     "connects_to": [
@@ -233,7 +233,7 @@
       "Regent's Square",
       "Karanahn Sidequests"
     ],
-    "requires": "|Karanahn Barracks Key|"
+    "requires": "(|Karanahn Barracks Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:9|)"
   },
   "Digmoore Station": {
     "connects_to": [
@@ -247,14 +247,14 @@
       "Chelsea Court",
       "Hyde Park Sidequests"
     ],
-    "requires": "|Hyde Park Key|"
+    "requires": "(|Hyde Park Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:10|)"
   },
   "Vault of Ice": {
     "connects_to": [
       "Emperor's Retreat",
       "Entrance Hall Sidequests"
     ],
-    "requires": ""
+    "requires": "(|Krokosphinx Dungeons Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:7|)"
   },
   "Emperor's Retreat": {
     "connects_to": [
@@ -268,14 +268,14 @@
       "Chelsea Court Sidequests",
       "Northguard"
     ],
-    "requires": "|Chelsea Court Key|"
+    "requires": "(|Chelsea Court Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:11|)"
   },
   "The Ironworks": {
     "connects_to": [
       "Scotland Yard",
       "Regent's Square Sidequests"
     ],
-    "requires": "|Progressive Pip Cost:4|"
+    "requires": "|Progressive Pip Cost:4| AND (({YamlDisabled(progressivetravel)} AND |The Ironworks Key|) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:12|))"
   },
   "Scotland Yard": {
     "connects_to": [
@@ -291,20 +291,20 @@
       "Knight's Court",
       "Newgate Prison Sidequests"
     ],
-    "requires": "|Newgate Prison Key|"
+    "requires": "(|Newgate Prison Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:13|)"
   },
   "Knight's Court": {
     "connects_to": [
       "Katzenstein's Lab",
       "Knight's Court Sidequests"
     ],
-    "requires": "|Knight's Court Key|"
+    "requires": "(|Knight's Court Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:14|)"
   },
   "Katzenstein's Lab": {
     "connects_to": [
       "Royal Museum"
     ],
-    "requires": ""
+    "requires": "(|Katzenstein's Lab Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:15|)"
   },
   "Royal Museum": {
     "connects_to": [
@@ -312,7 +312,7 @@
       "Counterweight West",
       "Big Ben"
     ],
-    "requires": "|Royal Museum Key|"
+    "requires": "(|Royal Museum Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:16|)"
   },
   "Counterweight East": {
     "connects_to": [],
@@ -333,7 +333,7 @@
       "Vigrid Roughland",
       "Savarstaad Pass Sidequests"
     ],
-    "requires": "|Savarstaad Pass Key|"
+    "requires": "(|Savarstaad Pass Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Grizzleheim Key|)"
   },
   "Savarstaad Pass Sidequests": {
     "connects_to": [],
@@ -344,7 +344,7 @@
       "Frostholm",
       "Vigrid Roughland Sidequests"
     ],
-    "requires": "|Vigrid Roughland Key|"
+    "requires": "(|Vigrid Roughland Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Grizzleheim Key:2|)"
   },
   "Vigrid Roughland Sidequests": {
     "connects_to": [],
@@ -354,7 +354,7 @@
     "connects_to": [
       "Mirkholm Keep Sidequests"
     ],
-    "requires": "|Mirkholm Keep Key|"
+    "requires": "(|Mirkholm Keep Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Grizzleheim Key:3|)"
   },
   "Mirkholm Keep Sidequests": {
     "connects_to": [],
@@ -428,7 +428,7 @@
   },
   "Trip to the Library": {
     "connects_to": [],
-    "requires": "|Chamber of Fire Key| AND |Royal Hall Key|"
+    "requires": "(|Chamber of Fire Key| AND |Royal Hall Key| AND {YamlDisabled(progressivetravel)}) OR ({YamlEnabled(progressivetravel)} AND |Progressive Street Key:3|)"
   },
   "Digmoore Station Sidequests": {
     "connects_to": [],

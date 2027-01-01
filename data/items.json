@@ -90,7 +90,8 @@
       "count": 1,
       "name": "Triton Avenue Key",
       "category": [
-        "Wizard City Streets"
+        "Wizard City Streets",
+        "Wizard City Individual Streets"
       ],
       "progression": true
     },
@@ -98,7 +99,8 @@
       "count": 1,
       "name": "Firecat Alley Key",
       "category": [
-        "Wizard City Streets"
+        "Wizard City Streets",
+        "Wizard City Individual Streets"
       ],
       "progression": true
     },
@@ -106,7 +108,8 @@
       "count": 1,
       "name": "Cyclops Lane Key",
       "category": [
-        "Wizard City Streets"
+        "Wizard City Streets",
+        "Wizard City Individual Streets"
       ],
       "progression": true
     },
@@ -176,6 +179,14 @@
     },
     {
       "count": 1,
+      "name": "Krokosphinx Dungeons Key",
+      "category": [
+        "Krokotopia Streets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Krok Family Tombs Key",
       "category": [
         "Krokotopia Streets"
@@ -217,6 +228,14 @@
     },
     {
       "count": 1,
+      "name": "The Ironworks Key",
+      "category": [
+        "Marleybone Streets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Newgate Prison Key",
       "category": [
         "Marleybone Streets"
@@ -226,6 +245,14 @@
     {
       "count": 1,
       "name": "Knight's Court Key",
+      "category": [
+        "Marleybone Streets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Katzenstein's Lab Key",
       "category": [
         "Marleybone Streets"
       ],
@@ -909,6 +936,32 @@
       "category": [
         "Wysteria",
         "Wysteria Keys"
+      ],
+      "progression": true
+    },
+    {
+      "count": 16,
+      "name": "Progressive Street Key",
+      "category": [
+        "Progressive Street Keys"
+      ],
+      "progression": true
+    },
+    {
+      "count": 3,
+      "name": "Progressive Grizzleheim Key",
+      "category": [
+        "Progressive Street Keys",
+        "Grizzleheim"
+      ],
+      "progression": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Wysteria Key",
+      "category": [
+        "Progressive Street Keys",
+        "Wysteria"
       ],
       "progression": true
     }

@@ -33,6 +33,15 @@
       "default": false,
       "group": "Checks and Sanities"
     },
+    "progressivetravel": {
+      "description": [
+        "Choose whether streets should have unique Keys to access, or if keys should be progressive"
+      ],
+      "type": "Toggle",
+      "display_name": "Progressive Street Access",
+      "default": false,
+      "group": "Game Options"
+    },
     "activities": {
       "description": [
         "Add locations for minigames in the Pet Pavilion and Fairegrounds"
