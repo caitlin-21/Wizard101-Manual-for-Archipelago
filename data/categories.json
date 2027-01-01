@@ -76,6 +76,13 @@
     ],
     "hidden": true
   },
+  "Wysteria Keys": {
+    "yaml_option": [
+      "wysteria",
+      "!progressivetravel"
+    ],
+    "hidden": false
+  },
   "Wysteria Streets": {
     "yaml_option": [
       "!progressivetravel",
