@@ -4445,7 +4445,7 @@
     },
     {
       "name": "Odji Sokkwi",
-      "region": "Hall of Champions",
+      "region": "Grand Arena",
       "category": [
         "Krokotopia Enemies",
         "KT - Hall of Champions Enemies"
@@ -4481,10 +4481,10 @@
     },
     {
       "name": "Vault Haunter",
-      "region": "Hall of Champions",
+      "region": "Vault of Ice",
       "category": [
         "Krokotopia Enemies",
-        "KT - Hall of Champions Enemies"
+        "KT - Vault of Ice Enemies"
       ],
       "requires": ""
     },
